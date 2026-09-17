@@ -1,0 +1,61 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Thunderobot\\source\\repos\\darkreg\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{537F5ACB-D741-4196-9664-AE48F87DDC16}|darkreg\\darkreg.csproj|c:\\users\\thunderobot\\source\\repos\\darkreg\\darkreg\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{537F5ACB-D741-4196-9664-AE48F87DDC16}|darkreg\\darkreg.csproj|solutionrelative:darkreg\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{537F5ACB-D741-4196-9664-AE48F87DDC16}|darkreg\\darkreg.csproj|c:\\users\\thunderobot\\source\\repos\\darkreg\\darkreg\\darkreg.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{537F5ACB-D741-4196-9664-AE48F87DDC16}|darkreg\\darkreg.csproj|solutionrelative:darkreg\\darkreg.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 48,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "darkreg",
+              "DocumentMoniker": "C:\\Users\\Thunderobot\\source\\repos\\darkreg\\darkreg\\darkreg.csproj",
+              "RelativeDocumentMoniker": "darkreg\\darkreg.csproj",
+              "ToolTip": "C:\\Users\\Thunderobot\\source\\repos\\darkreg\\darkreg\\darkreg.csproj",
+              "RelativeToolTip": "darkreg\\darkreg.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-09-17T16:20:29.389Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Thunderobot\\source\\repos\\darkreg\\darkreg\\Program.cs",
+              "RelativeDocumentMoniker": "darkreg\\Program.cs",
+              "ToolTip": "C:\\Users\\Thunderobot\\source\\repos\\darkreg\\darkreg\\Program.cs",
+              "RelativeToolTip": "darkreg\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAACkCQAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-17T16:19:15.488Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
