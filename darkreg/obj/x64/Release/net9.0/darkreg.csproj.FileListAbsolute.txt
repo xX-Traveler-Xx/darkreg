@@ -1,0 +1,15 @@
+C:\Users\Thunderobot\source\repos\darkreg\darkreg\bin\x64\Release\net9.0\darkreg.exe
+C:\Users\Thunderobot\source\repos\darkreg\darkreg\bin\x64\Release\net9.0\darkreg.deps.json
+C:\Users\Thunderobot\source\repos\darkreg\darkreg\bin\x64\Release\net9.0\darkreg.runtimeconfig.json
+C:\Users\Thunderobot\source\repos\darkreg\darkreg\bin\x64\Release\net9.0\darkreg.dll
+C:\Users\Thunderobot\source\repos\darkreg\darkreg\bin\x64\Release\net9.0\darkreg.pdb
+C:\Users\Thunderobot\source\repos\darkreg\darkreg\obj\x64\Release\net9.0\darkreg.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Thunderobot\source\repos\darkreg\darkreg\obj\x64\Release\net9.0\darkreg.AssemblyInfoInputs.cache
+C:\Users\Thunderobot\source\repos\darkreg\darkreg\obj\x64\Release\net9.0\darkreg.AssemblyInfo.cs
+C:\Users\Thunderobot\source\repos\darkreg\darkreg\obj\x64\Release\net9.0\darkreg.csproj.CoreCompileInputs.cache
+C:\Users\Thunderobot\source\repos\darkreg\darkreg\obj\x64\Release\net9.0\darkreg.sourcelink.json
+C:\Users\Thunderobot\source\repos\darkreg\darkreg\obj\x64\Release\net9.0\darkreg.dll
+C:\Users\Thunderobot\source\repos\darkreg\darkreg\obj\x64\Release\net9.0\refint\darkreg.dll
+C:\Users\Thunderobot\source\repos\darkreg\darkreg\obj\x64\Release\net9.0\darkreg.pdb
+C:\Users\Thunderobot\source\repos\darkreg\darkreg\obj\x64\Release\net9.0\darkreg.genruntimeconfig.cache
+C:\Users\Thunderobot\source\repos\darkreg\darkreg\obj\x64\Release\net9.0\ref\darkreg.dll

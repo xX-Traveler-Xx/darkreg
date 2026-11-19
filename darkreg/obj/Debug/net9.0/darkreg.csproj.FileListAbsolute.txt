@@ -12,3 +12,4 @@ C:\Users\Thunderobot\source\repos\darkreg\darkreg\obj\Debug\net9.0\refint\darkre
 C:\Users\Thunderobot\source\repos\darkreg\darkreg\obj\Debug\net9.0\darkreg.pdb
 C:\Users\Thunderobot\source\repos\darkreg\darkreg\obj\Debug\net9.0\darkreg.genruntimeconfig.cache
 C:\Users\Thunderobot\source\repos\darkreg\darkreg\obj\Debug\net9.0\ref\darkreg.dll
+C:\Users\Thunderobot\source\repos\darkreg\darkreg\obj\Debug\net9.0\darkreg.sourcelink.json

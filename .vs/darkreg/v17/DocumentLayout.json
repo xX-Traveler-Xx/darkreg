@@ -9,6 +9,10 @@
     {
       "AbsoluteMoniker": "D:0:0:{537F5ACB-D741-4196-9664-AE48F87DDC16}|darkreg\\darkreg.csproj|c:\\users\\thunderobot\\source\\repos\\darkreg\\darkreg\\darkreg.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
       "RelativeMoniker": "D:0:0:{537F5ACB-D741-4196-9664-AE48F87DDC16}|darkreg\\darkreg.csproj|solutionrelative:darkreg\\darkreg.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{537F5ACB-D741-4196-9664-AE48F87DDC16}|darkreg\\darkreg.csproj|c:\\users\\thunderobot\\source\\repos\\darkreg\\darkreg\\app.manifest||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{537F5ACB-D741-4196-9664-AE48F87DDC16}|darkreg\\darkreg.csproj|solutionrelative:darkreg\\app.manifest||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,7 +22,7 @@
       "DocumentGroups": [
         {
           "DockedHeight": 48,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Bookmark",
@@ -27,6 +31,19 @@
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "app.manifest",
+              "DocumentMoniker": "C:\\Users\\Thunderobot\\source\\repos\\darkreg\\darkreg\\app.manifest",
+              "RelativeDocumentMoniker": "darkreg\\app.manifest",
+              "ToolTip": "C:\\Users\\Thunderobot\\source\\repos\\darkreg\\darkreg\\app.manifest",
+              "RelativeToolTip": "darkreg\\app.manifest",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001203|",
+              "WhenOpened": "2026-11-15T15:06:34.999Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -48,7 +65,7 @@
               "RelativeDocumentMoniker": "darkreg\\Program.cs",
               "ToolTip": "C:\\Users\\Thunderobot\\source\\repos\\darkreg\\darkreg\\Program.cs",
               "RelativeToolTip": "darkreg\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAACkCQAAAAAAAA==",
+              "ViewState": "AgIAAHgBAAAAAAAAAAAuwIQBAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-09-17T16:19:15.488Z",
               "EditorCaption": ""
