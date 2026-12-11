@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("darkreg")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cb8f9a26feba8f3cb8bb20b9bd06708257aacae6")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+54d986e1e58897a8a79f1dc06b0b69baa868ac0e")]
 [assembly: System.Reflection.AssemblyProductAttribute("darkreg")]
 [assembly: System.Reflection.AssemblyTitleAttribute("darkreg")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

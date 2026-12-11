@@ -1,18 +1,26 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Thunderobot\\source\\repos\\darkreg\\",
+  "WorkspaceRootPath": "C:\\Users\\Thunderobot\\source\\repos\\Special League\\darkreg\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{537F5ACB-D741-4196-9664-AE48F87DDC16}|darkreg\\darkreg.csproj|c:\\users\\thunderobot\\source\\repos\\darkreg\\darkreg\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{537F5ACB-D741-4196-9664-AE48F87DDC16}|darkreg\\darkreg.csproj|c:\\users\\thunderobot\\source\\repos\\special league\\darkreg\\darkreg\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{537F5ACB-D741-4196-9664-AE48F87DDC16}|darkreg\\darkreg.csproj|solutionrelative:darkreg\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{537F5ACB-D741-4196-9664-AE48F87DDC16}|darkreg\\darkreg.csproj|c:\\users\\thunderobot\\source\\repos\\darkreg\\darkreg\\darkreg.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
-      "RelativeMoniker": "D:0:0:{537F5ACB-D741-4196-9664-AE48F87DDC16}|darkreg\\darkreg.csproj|solutionrelative:darkreg\\darkreg.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+      "AbsoluteMoniker": "D:0:0:{537F5ACB-D741-4196-9664-AE48F87DDC16}|darkreg\\darkreg.csproj|c:\\users\\thunderobot\\source\\repos\\special league\\darkreg\\darkreg\\ico.ico||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{537F5ACB-D741-4196-9664-AE48F87DDC16}|darkreg\\darkreg.csproj|solutionrelative:darkreg\\ico.ico||{177559E0-D141-11D0-92DF-00A0C9138C45}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{537F5ACB-D741-4196-9664-AE48F87DDC16}|darkreg\\darkreg.csproj|c:\\users\\thunderobot\\source\\repos\\darkreg\\darkreg\\app.manifest||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "AbsoluteMoniker": "D:0:0:{537F5ACB-D741-4196-9664-AE48F87DDC16}|darkreg\\darkreg.csproj|c:\\users\\thunderobot\\source\\repos\\special league\\darkreg\\darkreg\\ico.png||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{537F5ACB-D741-4196-9664-AE48F87DDC16}|darkreg\\darkreg.csproj|solutionrelative:darkreg\\ico.png||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{537F5ACB-D741-4196-9664-AE48F87DDC16}|darkreg\\darkreg.csproj|c:\\users\\thunderobot\\source\\repos\\special league\\darkreg\\darkreg\\app.manifest||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
       "RelativeMoniker": "D:0:0:{537F5ACB-D741-4196-9664-AE48F87DDC16}|darkreg\\darkreg.csproj|solutionrelative:darkreg\\app.manifest||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{537F5ACB-D741-4196-9664-AE48F87DDC16}|darkreg\\darkreg.csproj|c:\\users\\thunderobot\\source\\repos\\special league\\darkreg\\darkreg\\darkreg.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{537F5ACB-D741-4196-9664-AE48F87DDC16}|darkreg\\darkreg.csproj|solutionrelative:darkreg\\darkreg.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,7 +30,7 @@
       "DocumentGroups": [
         {
           "DockedHeight": 48,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Bookmark",
@@ -34,38 +42,60 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "app.manifest",
-              "DocumentMoniker": "C:\\Users\\Thunderobot\\source\\repos\\darkreg\\darkreg\\app.manifest",
-              "RelativeDocumentMoniker": "darkreg\\app.manifest",
-              "ToolTip": "C:\\Users\\Thunderobot\\source\\repos\\darkreg\\darkreg\\app.manifest",
-              "RelativeToolTip": "darkreg\\app.manifest",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001203|",
-              "WhenOpened": "2026-11-15T15:06:34.999Z",
-              "EditorCaption": ""
+              "DocumentIndex": 1,
+              "Title": "ico.ico - Icon [1024x1024, 32-\u0440\u0430\u0437\u0440\u044F\u0434\u043D\u043E\u0435, BMP]",
+              "DocumentMoniker": "C:\\Users\\Thunderobot\\source\\repos\\Special League\\darkreg\\darkreg\\ico.ico",
+              "RelativeDocumentMoniker": "darkreg\\ico.ico",
+              "ToolTip": "C:\\Users\\Thunderobot\\source\\repos\\Special League\\darkreg\\darkreg\\ico.ico - Icon [1024x1024, 32-\u0440\u0430\u0437\u0440\u044F\u0434\u043D\u043E\u0435, BMP]",
+              "RelativeToolTip": "darkreg\\ico.ico - Icon [1024x1024, 32-\u0440\u0430\u0437\u0440\u044F\u0434\u043D\u043E\u0435, BMP]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001525|",
+              "WhenOpened": "2026-11-24T10:36:06.174Z",
+              "EditorCaption": " - Icon [1024x1024, 32-\u0440\u0430\u0437\u0440\u044F\u0434\u043D\u043E\u0435, BMP]"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
+              "Title": "ico.png - PNG [1024x1024, 32-\u0440\u0430\u0437\u0440\u044F\u0434\u043D\u043E\u0435, PNG]",
+              "DocumentMoniker": "C:\\Users\\Thunderobot\\source\\repos\\Special League\\darkreg\\darkreg\\ico.png",
+              "RelativeDocumentMoniker": "darkreg\\ico.png",
+              "ToolTip": "C:\\Users\\Thunderobot\\source\\repos\\Special League\\darkreg\\darkreg\\ico.png - PNG [1024x1024, 32-\u0440\u0430\u0437\u0440\u044F\u0434\u043D\u043E\u0435, PNG]",
+              "RelativeToolTip": "darkreg\\ico.png - PNG [1024x1024, 32-\u0440\u0430\u0437\u0440\u044F\u0434\u043D\u043E\u0435, PNG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2026-11-24T10:36:05.398Z",
+              "EditorCaption": " - PNG [1024x1024, 32-\u0440\u0430\u0437\u0440\u044F\u0434\u043D\u043E\u0435, PNG]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "app.manifest",
+              "DocumentMoniker": "C:\\Users\\Thunderobot\\source\\repos\\Special League\\darkreg\\darkreg\\app.manifest",
+              "RelativeDocumentMoniker": "darkreg\\app.manifest",
+              "ToolTip": "C:\\Users\\Thunderobot\\source\\repos\\Special League\\darkreg\\darkreg\\app.manifest",
+              "RelativeToolTip": "darkreg\\app.manifest",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001203|",
+              "WhenOpened": "2026-11-15T15:06:34.999Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "darkreg",
-              "DocumentMoniker": "C:\\Users\\Thunderobot\\source\\repos\\darkreg\\darkreg\\darkreg.csproj",
+              "DocumentMoniker": "C:\\Users\\Thunderobot\\source\\repos\\Special League\\darkreg\\darkreg\\darkreg.csproj",
               "RelativeDocumentMoniker": "darkreg\\darkreg.csproj",
-              "ToolTip": "C:\\Users\\Thunderobot\\source\\repos\\darkreg\\darkreg\\darkreg.csproj",
+              "ToolTip": "C:\\Users\\Thunderobot\\source\\repos\\Special League\\darkreg\\darkreg\\darkreg.csproj",
               "RelativeToolTip": "darkreg\\darkreg.csproj",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-09-17T16:20:29.389Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-09-17T16:20:29.389Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Thunderobot\\source\\repos\\darkreg\\darkreg\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\Thunderobot\\source\\repos\\Special League\\darkreg\\darkreg\\Program.cs",
               "RelativeDocumentMoniker": "darkreg\\Program.cs",
-              "ToolTip": "C:\\Users\\Thunderobot\\source\\repos\\darkreg\\darkreg\\Program.cs*",
-              "RelativeToolTip": "darkreg\\Program.cs*",
-              "ViewState": "AgIAAHgBAAAAAAAAAAAuwHYBAAAPAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\Thunderobot\\source\\repos\\Special League\\darkreg\\darkreg\\Program.cs",
+              "RelativeToolTip": "darkreg\\Program.cs",
+              "ViewState": "AgIAANIDAAAAAAAAAAAIwOwDAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-09-17T16:19:15.488Z",
               "EditorCaption": ""

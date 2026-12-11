@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Thunderobot\\source\\repos\\darkreg\\darkreg\\darkreg.csproj",
+      "projectUniqueName": "C:\\Users\\Thunderobot\\source\\repos\\Special League\\darkreg\\darkreg\\darkreg.csproj",
       "projectName": "darkreg",
-      "projectPath": "C:\\Users\\Thunderobot\\source\\repos\\darkreg\\darkreg\\darkreg.csproj",
+      "projectPath": "C:\\Users\\Thunderobot\\source\\repos\\Special League\\darkreg\\darkreg\\darkreg.csproj",
       "packagesPath": "C:\\Users\\Thunderobot\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Thunderobot\\source\\repos\\darkreg\\darkreg\\obj\\",
+      "outputPath": "C:\\Users\\Thunderobot\\source\\repos\\Special League\\darkreg\\darkreg\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\Thunderobot\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -67,7 +67,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.321/PortableRuntimeIdentifierGraph.json"
       }
     }
   }
